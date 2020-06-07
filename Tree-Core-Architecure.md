@@ -1,6 +1,6 @@
 _Tree Core is the internal data structure used to ensure a high level of flexibility and an extensible API for our application to evolve and support more features over the year!_
 
-`
+
 // The Index of the Array outlines the Display Positioning on the Web App
 // The TreeCore recursive structure will allow us to pull depth level out through recursion
 TreeCore: Core[];
@@ -14,12 +14,14 @@ Core: {
   // Store's all the files underneath this folder
   TreeCore: ...TreeCore,
 };
-`
+
 
 _Tree Core comes with Assistive Functions to help extract data from Tree Core using inferences to keep Tree Core as light as possible_
 
 // To retrieve the fileType of a specific file.
+
 `const getFileTypeFromPath = (core: Core): FileType => {}`
 
 // To generate the hyperLink of a specific file
+
 `const getHyperLinkFromPath = (core: Core): string => {}`
