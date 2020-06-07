@@ -6,7 +6,7 @@ _Tree Core is the internal data structure used to ensure a high level of flexibi
 // The TreeCore recursive structure will allow us to pull depth level out through recursion
 
 TreeCore: Core[];
-
+```
 Core: {
 
   // Store's Original File Path provided by Github API
@@ -21,7 +21,7 @@ Core: {
   // Store's all the files underneath this folder
   TreeCore: ...TreeCore,
 };
-
+```
 
 _Tree Core comes with Assistive Functions to help extract data from Tree Core using inferences to keep Tree Core as light as possible_
 
