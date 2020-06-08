@@ -17,7 +17,7 @@ Core: {
 ### Deletion
 
 ```js
-ApplicationVariables
+Client-Side Variables
 deletedOrder: number (The Last Deletion Number that occurred)
 ```
 
