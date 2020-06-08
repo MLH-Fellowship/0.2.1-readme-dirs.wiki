@@ -1,13 +1,17 @@
 _Tree Core is the internal data structure used to ensure a high level of flexibility and an extensible API for our application to evolve and support more features over the year!_
 
 
-// The Index of the Array outlines the Display Positioning on the Web App
-
-// The TreeCore recursive structure will allow us to pull depth level out through recursion
-```ApplicationVariables
+```
+ApplicationVariables
 deletedOrder: number (The Last Deletion Number that occurred)
 ```
-```TreeCore: Core[];```
+
+```
+// The Index of the Array outlines the Display Positioning on the Web App
+// The TreeCore recursive structure will allow us to pull depth level out through recursion
+TreeCore: Core[];
+```
+
 ```
 Core: {
 
@@ -27,37 +31,48 @@ Core: {
 
 _Tree Core comes with Assistive Functions to help extract data from Tree Core using inferences to keep Tree Core as light as possible_
 
-// To Generate the MarkDown Accessible Tree
-
-`const generateMarkDownTree = (treeCore: TreeCore): string => {}`
+```
+/*
+ * To Generate the MarkDown Accessible Tree
+*/
+const generateMarkDownTree = (treeCore: TreeCore): string => {}
+```
 
 > Deletion Methods
 
-// To Delete a specific File
-_The deletion algorithm must go through the whole level just to see if a realignment needs to be calculated and track the number that was deleted and see if it was the largest. If it was, do a TreeGeneration else do nothing. O(N)_
-
-`const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
-
+```
+/*
+ * To Delete a specific File
+*/
+const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
   // Must keep a constant eye on depthLevel's Largest Path String (For Comment Spacing) as traversal
-
   // If deleted element exceeds or matches largest path string then conduct a TreeGeneration otherwise, just delete
-}`
+}
+```
 
-// To Undo the Last X Deletions (Ctrl+Z)
-
-`const undoDeletions = (treeCore: TreeCore, deletedOrder: number, undoNumber: number = 1): void => {
-
+```
+/* 
+ * To Undo the Last X Deletions (Ctrl+Z)
+*/
+const undoDeletions = (treeCore: TreeCore, deletedOrder: number, undoNumber: number = 1): void => {
   // Search for DeletedOrder's number and set to -1 to undo the deletion.
-}`
+}
+```
 
 > Retrieval Methods
 
-// To retrieve the fileType of a specific file.
+```
+/*
+ * To retrieve the fileType of a specific file.
+*/
+const getFileTypeFromPath = (core: Core): FileType => {}
+```
 
-`const getFileTypeFromPath = (core: Core): FileType => {}`
-
-// To generate the hyperLink of a specific file
-
-`const getHyperLinkFromPath = (core: Core): string => {}`
+```
+/*
+ * To generate the hyperLink of a specific file
+*/
+const getHyperLinkFromPath = (core: Core): string => {}
+```
 
 
