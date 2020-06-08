@@ -2,6 +2,8 @@
 
 Tree Core is the internal data structure used to ensure a high level of flexibility and an extensible API for our application to evolve and support more features over the year!
 
+Core is just one file. (If the file is a folder, of course it will have files underneath it with treeCore)
+
 ## Configuration
 
 
