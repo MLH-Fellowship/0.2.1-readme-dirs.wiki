@@ -14,14 +14,14 @@ Core: {
 };
 ```
 
-## Deletion
+### Deletion
 
 ```js
 ApplicationVariables
 deletedOrder: number (The Last Deletion Number that occurred)
 ```
 
-## Recursion
+### Recursion
 
 ```js
 // The Index of the Array outlines the Display Positioning on the Web App
