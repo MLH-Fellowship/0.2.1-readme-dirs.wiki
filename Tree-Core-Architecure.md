@@ -35,12 +35,14 @@ _Tree Core comes with Assistive Functions to help extract data from Tree Core us
 
 // To Delete a specific File
 _The deletion algorithm must go through the whole level just to see if a realignment needs to be calculated and track the number that was deleted and see if it was the largest. If it was, do a TreeGeneration else do nothing. O(N)_
+
 `const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
   // Must keep a constant eye on depthLevel's Largest Path String (For Comment Spacing) as traversal
   // If deleted element exceeds or matches largest path string then conduct a TreeGeneration otherwise, just delete
 }`
 
 // To Undo the Last X Deletions (Ctrl+Z)
+
 `const undoDeletions = (treeCore: TreeCore, deletedOrder: number, undoNumber: number = 1): void => {
   // Search for DeletedOrder's number and set to -1 to undo the deletion.
 }`
