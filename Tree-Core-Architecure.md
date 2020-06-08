@@ -53,7 +53,7 @@ const getHyperLinkFromPath = (core: Core): string => {}
 
 Retrieve the fileType of a specific file.
 
-```
+```js
 const getFileTypeFromPath = (core: Core): FileType => {}
 ```
 
@@ -61,7 +61,7 @@ const getFileTypeFromPath = (core: Core): FileType => {}
 
 #### Delete a specific File
 
-```
+```js
 const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
   // Must keep a constant eye on depthLevel's Largest Path String (For Comment Spacing) as traversal
   // If deleted element exceeds or matches largest path string then conduct a TreeGeneration otherwise, just delete
@@ -72,7 +72,7 @@ const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
 
 Undo the Last X Deletions (Ctrl+Z)
 
-```
+```js
 const undoDeletions = (treeCore: TreeCore, deletedOrder: number, undoNumber: number = 1): void => {
   // Search for DeletedOrder's number and set to -1 to undo the deletion.
 }
