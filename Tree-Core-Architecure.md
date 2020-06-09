@@ -52,6 +52,20 @@ getCopyToClipboardContents = (treeCore: TreeCore): string => {
 }
 ```
 
+#### Comments
+
+```js
+const getCommentForPath = (path: string) => {
+  // Retrieves the auto generated comments for common folders
+}
+```
+
+```js
+const setCommentForPath = (path: string) => {
+  // Sets comment for a path (Editing)
+}
+```
+
 #### Hyperlinks
 
 Generate the hyperLink of a specific file
