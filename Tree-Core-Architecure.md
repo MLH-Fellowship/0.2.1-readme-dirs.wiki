@@ -55,13 +55,13 @@ getCopyToClipboardContents = (treeCore: TreeCore): string => {
 #### Comments
 
 ```js
-const getCommentForPath = (path: string) => {
+const getCommentForPath = (path: string): string => {
   // Retrieves the auto generated comments for common folders
 }
 ```
 
 ```js
-const setCommentForPath = (path: string) => {
+const setCommentForPath = (path: string, comment: string): void => {
   // Sets comment for a path (Editing)
 }
 ```
