@@ -3,6 +3,7 @@ _This repository allows you to auto-generate hyperlink and markdown accessible p
 # Features Supported
 * Ability to generate HyperLinks inside a Markdown Accessible Code Block
 * Ability to Auto-Generate Comments for Common Files
+* Ability to Align all Comments within a specific Depth Level
 * Ability to Edit Auto-Generated Comments for Files
 * Ability to accordion view compress and uncompress folder structures
 * Ability to delete specific files or entire folders if you don't want them included in your README
