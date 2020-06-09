@@ -20,7 +20,7 @@ Core: {
 
 ```js
 Client-Side Variables
-deletedOrder: number (The Last Deletion Number that occurred)
+lastDeletedOrder: number (The Last Deletion Number that occurred)
 ```
 
 ### Recursion
@@ -76,7 +76,9 @@ const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
 Undo the Last X Deletions (Ctrl+Z)
 
 ```js
-const undoDeletions = (treeCore: TreeCore, deletedOrder: number, undoNumber: number = 1): void => {
-  // Search for DeletedOrder's number and set to -1 to undo the deletion.
+const undoDeletions = (treeCore: TreeCore, lastDeletedOrder: number, undoNumber: number = 1): void => {
+  // Everything in the TreeCore that has a deletedOrder with the range of (lastDeletedOrder - undoNumber)
+  // Ex: LDO = 5, UN = 3, means anything with numbers 5,4,3 will has their deletedOrder set to -1 (No Longer Deleted).
+  // Save the new deletedOrder number EX: LDO = 2.
 }
 ```
