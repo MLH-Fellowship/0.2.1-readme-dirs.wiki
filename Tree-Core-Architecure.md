@@ -2,7 +2,7 @@ _This page is meant for anyone who wants to learn more about the internal Data S
 
 # Tree Core
 
-Tree Core is an array of Core's which is the internal data structure used the represent a file. Tree Core is an array of Core's which essentially is the repository file structure. Note that file's could be folders and thus contain their own "Tree" of files inside it.
+Tree Core is an array of Core's which is the internal data structure used the represent a file. Tree Core is an array of Core's which essentially is the repository file structure. Note that file's could be folders and thus contain their own "Tree" of files inside it. Note that during a deletion, nothing is ever deleted from the tree just marked as if it was deleted.
 
 ## Configuration
 
@@ -42,6 +42,14 @@ Generate the MarkDown Accessible Tree
 
 ```js
 const generateMarkDownTree = (treeCore: TreeCore): string => {}
+```
+
+#### 
+
+```js
+getCopyToClipboardContents = (treeCore: TreeCore): string => {
+  // Will be the MarkDownTree without the deletedCore's (Any core with deletedOrder > -1)
+}
 ```
 
 #### Hyperlinks
