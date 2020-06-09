@@ -49,7 +49,7 @@ const generateMarkDownTree = (treeCore: TreeCore): string => {}
 Generate the hyperLink of a specific file
 
 ```js
-const getHyperLinkFromPath = (core: Core): string => {}
+const getHyperLinkFromPath = (path: string): string => {}
 ```
 
 #### Filetypes
@@ -57,7 +57,7 @@ const getHyperLinkFromPath = (core: Core): string => {}
 Retrieve the fileType of a specific file.
 
 ```js
-const getFileTypeFromPath = (core: Core): FileType => {}
+const getFileTypeFromPath = (path: string): FileType => {}
 ```
 
 ### Deletion
