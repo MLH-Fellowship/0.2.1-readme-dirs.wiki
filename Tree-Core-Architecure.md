@@ -1,8 +1,8 @@
+_This page is meant for anyone who wants to learn more about the internal Data Structures this repository uses to generate the markdown accessible & hyperlink enabled project structure's for README's to help beginner developers understand how to approach a codebase._
+
 # Tree Core
 
-Tree Core is the internal data structure used to ensure a high level of flexibility and an extensible API for our application to evolve and support more features over the year!
-
-Core is just one file. (If the file is a folder, of course it will have files underneath it with treeCore)
+Tree Core is an array of Core's which is the internal data structure used the represent a file. Tree Core is an array of Core's which essentially is the repository file structure. Note that file's could be folders and thus contain their own "Tree" of files inside it.
 
 ## Configuration
 
