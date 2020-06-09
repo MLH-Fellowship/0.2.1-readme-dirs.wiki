@@ -28,6 +28,7 @@ deletedOrder: number (The Last Deletion Number that occurred)
 ```js
 // The Index of the Array outlines the Display Positioning on the Web App
 // The TreeCore recursive structure will allow us to pull depth level out through recursion
+// This is done because Folders can contain Folders which can contain Folders...You get the idea.
 TreeCore: Core[];
 ```
 
