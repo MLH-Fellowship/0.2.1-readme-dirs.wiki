@@ -1,0 +1,8 @@
+_This repository allows you to auto-generate hyperlink and markdown accessible project structures that you can copy into your README for a better developer experience!_
+
+# Features Supported
+* Ability to generate HyperLinks inside a Markdown Accessible Code Block
+* Ability to accordion view compress and uncompress folder structures
+* Ability to delete specific files or entire folders if you don't want them included in your README
+* Ability to Redo or Undo a batch change of deletions in case a mistake was made
+* Ability to provide Custom Icons depending on the FileType
