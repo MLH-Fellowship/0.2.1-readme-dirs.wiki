@@ -60,6 +60,17 @@ Retrieve the fileType of a specific file.
 const getFileTypeFromPath = (path: string): FileType => {}
 ```
 
+#### 
+
+Retrieve the longest path length in a level for comment alignment
+
+```js
+const LargestPathLengthInLevel = (treeCore: TreeCore, depthLevel: number): FileType => {
+  // If depthLevel is outOfBounds this will return -1
+}
+```
+
+
 ### Deletion
 
 #### Delete a specific File
