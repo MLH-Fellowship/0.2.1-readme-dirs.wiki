@@ -99,8 +99,10 @@ const largestPathLengthInLevel = (treeCore: TreeCore, depthLevel: number): numbe
 
 ```js
 const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
+  // lastDeletedOrder is used by this function (Global Variable)
   // Must keep a constant eye on depthLevel's Largest Path String (For Comment Spacing) as traversal
   // If deleted element exceeds or matches largest path string then conduct a TreeGeneration otherwise, just delete
+  // lastDeletedOrder is increased by 1
 }
 ```
 
@@ -109,7 +111,8 @@ const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
 Undo the Last X Deletions (Ctrl+Z)
 
 ```js
-const undoDeletions = (treeCore: TreeCore, lastDeletedOrder: number, undoNumber: number = 1): void => {
+const undoDeletions = (treeCore: TreeCore, undoNumber: number = 1): void => {
+  // lastDeletedOrder is used by this function (Global Variable)
   // Everything in the TreeCore that has a deletedOrder with the range of (lastDeletedOrder - undoNumber)
   // Ex: LDO = 5, UN = 3, means anything with numbers 5,4,3 will has their deletedOrder set to -1 (No Longer Deleted).
   // Save the new deletedOrder number EX: LDO = 2.
