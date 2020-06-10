@@ -47,7 +47,7 @@ const generateMarkDownTree = (treeCore: TreeCore): string => {}
 #### 
 
 ```js
-getCopyToClipboardContents = (treeCore: TreeCore): string => {
+const getCopyToClipboardContents = (treeCore: TreeCore): string => {
   // Will be the MarkDownTree without the deletedCore's (Any core with deletedOrder > -1)
 }
 ```
