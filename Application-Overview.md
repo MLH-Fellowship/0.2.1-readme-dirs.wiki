@@ -1,5 +1,14 @@
 _This repository allows you to auto-generate hyperlink and markdown accessible project structures that you can copy into your README for a better developer experience!_
 
+# How to Use
+### Web Application
+1. Paste Github URL of Repository
+2. Edit the tree by deleting what you don't need / editing file comments
+3. Click Copy Tree
+
+### Terminal (Command Line) (UnSupported)
+1. 
+
 # Features Supported
 * Ability to generate HyperLinks inside a Markdown Accessible Code Block
 * Comments 
