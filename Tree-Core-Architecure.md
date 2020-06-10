@@ -19,7 +19,7 @@ Core: {
 ### Deletion
 
 ```js
-Client-Side Variables
+Global Instance Client-Side Variables (Can be accessed by any function without passing it)
 lastDeletedOrder: number (The Last Deletion Number that occurred)
 ```
 
