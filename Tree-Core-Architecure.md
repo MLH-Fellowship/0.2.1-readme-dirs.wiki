@@ -82,6 +82,17 @@ Retrieve the fileType of a specific file.
 const getFileTypeFromPath = (path: string): FileType => {}
 ```
 
+
+#### FileIcons
+
+Retrieve the FileIcons of a specific FilType.
+
+```js
+const getFileIconFromFileType = (fileType: FileType): Icon => {
+  // References the IconToFile Mapping Object to return the correct Icon
+}
+```
+
 #### 
 
 Retrieve the longest path length in a level for comment alignment
