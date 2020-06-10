@@ -102,7 +102,8 @@ const deleteFileFromPath = (treeCore: TreeCore, path: string): void => {
   // lastDeletedOrder is used by this function (Global Variable)
   // Must keep a constant eye on depthLevel's Largest Path String (For Comment Spacing) as traversal
   // If deleted element exceeds or matches largest path string then conduct a TreeGeneration otherwise, just delete
-  // lastDeletedOrder is increased by 1
+  // IF the file is a FOLDER, then everything inside the folder (Recursively is set to lastDeletedOrder)
+  // lastDeletedOrder is increased by 1 (ONLY ONE AT ANY TIME THIS FUNCTION IS CALLED)
 }
 ```
 
