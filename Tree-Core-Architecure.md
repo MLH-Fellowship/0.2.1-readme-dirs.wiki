@@ -87,7 +87,7 @@ const getFileTypeFromPath = (path: string): FileType => {}
 Retrieve the longest path length in a level for comment alignment
 
 ```js
-const largestPathLengthInLevel = (treeCore: TreeCore, depthLevel: number): number => {
+const getLargestPathLengthInLevel = (treeCore: TreeCore, depthLevel: number): number => {
   // If depthLevel is outOfBounds this will return -1
 }
 ```
