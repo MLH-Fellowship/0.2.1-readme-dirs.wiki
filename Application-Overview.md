@@ -8,6 +8,6 @@ _This repository allows you to auto-generate hyperlink and markdown accessible p
   * Ability to Edit Auto-Generated Comments for Files
 * Deletion & Undo
   * Ability to delete specific files or entire folders if you don't want them included in your README
-  * Ability to Redo or Undo a batch change of deletions in case a mistake was made
+  * Ability to Undo a batch change of deletions in case a mistake was made
 * Ability to provide Custom Icons depending on the FileType
 * Ability to accordion view compress and uncompress folder structures (Just on the application not on the README)
